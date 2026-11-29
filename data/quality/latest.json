@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T01:06:36.458800+00:00",
+  "generated_at": "2026-11-29T09:14:10.083848+00:00",
   "passed": true,
   "checks": [
     {
       "name": "status_not_empty",
       "passed": true,
       "severity": "error",
-      "observed": 1553834,
+      "observed": 1556353,
       "detail": "raw.station_status must contain rows"
     },
     {
