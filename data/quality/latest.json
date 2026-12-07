@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T03:10:00.584492+00:00",
+  "generated_at": "2026-12-07T14:01:52.898013+00:00",
   "passed": true,
   "checks": [
     {
       "name": "status_not_empty",
       "passed": true,
       "severity": "error",
-      "observed": 1599184,
+      "observed": 1601704,
       "detail": "raw.station_status must contain rows"
     },
     {
@@ -27,7 +27,7 @@
       "name": "raw_freshness",
       "passed": true,
       "severity": "warn",
-      "observed": 1,
+      "observed": 0,
       "detail": "newest snapshot should be under 120 minutes old"
     },
     {
